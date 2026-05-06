@@ -41,22 +41,38 @@ Altyapı klasörünü masaüstüne atıp visual studio ile açtıktan sonr .env 
 
 
 TOKEN=bot tokeni
+
 LOG_CHANNEL=log kanal id
+
 WHITELIST_USERS=whitelist kullanıcı id 
-BAN veya KICK
+
+
 PUNISHMENT_TYPE=BAN
+
 CHANNEL_CREATE_LIMIT=2
+
 CHANNEL_DELETE_LIMIT=1
+
 CHANNEL_UPDATE_LIMIT=3
+
 ROLE_CREATE_LIMIT=2
+
 ROLE_DELETE_LIMIT=1
+
 ROLE_UPDATE_LIMIT=3
+
 EMOJI_LIMIT=3
+
 STICKER_LIMIT=3
+
 BAN_LIMIT=2
+
 KICK_LIMIT=2
+
 GUILD_UPDATE_LIMIT=1
+
 WEBHOOK_LIMIT=2
+
 BOT_ADD_LIMIT=1
 
 Bunları doldurduktan sonra terminali açıp npm i yazıp modülleri indirin.
