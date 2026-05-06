@@ -1,4 +1,4 @@
-# Metehan Studio - Discord Public Welcome
+# Metehan Studio - Discord Guard Bot
 _____________________________________________________________________________________________________________
 
 Piyasada ki v12-v13 hatalı guard altyapılarından sıkıldınız mı? Discord sunucunuzun kayıt ihtiyaçları için harika bir altyapı yaptık.. 
